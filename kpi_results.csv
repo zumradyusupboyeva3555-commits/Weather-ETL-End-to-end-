@@ -1,0 +1,13 @@
+run_at,kpi,computed,expected,status
+2026-10-21 17:36:15,total_days,42.00,42.00,PASS
+2026-10-21 17:36:15,avg_temp,13.12,13.12,PASS
+2026-10-21 17:36:15,max_temp,24.40,24.40,PASS
+2026-10-21 17:36:15,hot_days,0.00,0.00,PASS
+2026-10-21 17:36:15,rainy_days,0.00,0.00,PASS
+2026-10-21 17:36:15,total_precipitation,0.00,0.00,PASS
+2026-10-21 17:36:15,temp_avg_errors,0.00,0.00,PASS
+2026-10-21 17:36:15,temp_range_errors,0.00,0.00,PASS
+2026-10-21 17:36:15,hot_flag_errors,0.00,0.00,PASS
+2026-10-21 17:36:15,rain_flag_errors,0.00,0.00,PASS
+2026-10-21 17:36:15,null_key_columns,0.00,0.00,PASS
+2026-10-21 17:36:15,duplicate_city_date,0.00,0.00,PASS

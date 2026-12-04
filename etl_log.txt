@@ -1,0 +1,100 @@
+2026-10-21 16:55:20,134 | INFO | run_pipeline | ============================================================
+2026-10-21 16:55:20,134 | INFO | run_pipeline | PIPELINE BOSHLANDI
+2026-10-21 16:55:20,135 | INFO | run_pipeline | BOSHLANDI: Extract: API -> raw_weather_data
+2026-10-21 16:55:33,085 | INFO | run_pipeline |   | Ulandi: ('ZUMRAD2555', 'weather_project')
+2026-10-21 16:55:33,093 | INFO | run_pipeline |   | OK: Tashkent (7 qator)
+2026-10-21 16:55:33,093 | INFO | run_pipeline |   | OK: Samarkand (7 qator)
+2026-10-21 16:55:33,093 | INFO | run_pipeline |   | OK: Bukhara (7 qator)
+2026-10-21 16:55:33,106 | INFO | run_pipeline |   | OK: Namangan (7 qator)
+2026-10-21 16:55:33,155 | INFO | run_pipeline |   | OK: Andijan (7 qator)
+2026-10-21 16:55:33,156 | INFO | run_pipeline |   | OK: Nukus (7 qator)
+2026-10-21 16:55:33,161 | INFO | run_pipeline |   | 42 ta qator yozildi (eskilari o'chirildi)
+2026-10-21 16:55:33,162 | INFO | run_pipeline | TUGADI (OK): Extract: API -> raw_weather_data [13.0 s]
+2026-10-21 16:55:33,162 | INFO | run_pipeline | BOSHLANDI: Transform: raw -> clean_weather_data
+2026-10-21 16:55:35,551 | INFO | run_pipeline |   | Raw dan o'qildi: 42 qator
+2026-10-21 16:55:35,551 | INFO | run_pipeline |   | 42 ta qator yozildi (eskilari o'chirildi)
+2026-10-21 16:55:35,551 | INFO | run_pipeline |   |    clean_id     city  ... is_hot_day                  loaded_at
+2026-10-21 16:55:35,552 | INFO | run_pipeline |   | 0       197  Andijan  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,552 | INFO | run_pipeline |   | 1       198  Andijan  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,552 | INFO | run_pipeline |   | 2       199  Andijan  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,552 | INFO | run_pipeline |   | 3       200  Andijan  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,553 | INFO | run_pipeline |   | 4       201  Andijan  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,553 | INFO | run_pipeline |   | 5       202  Andijan  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,553 | INFO | run_pipeline |   | 6       203  Andijan  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,553 | INFO | run_pipeline |   | 7       183  Bukhara  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,553 | INFO | run_pipeline |   | 8       184  Bukhara  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,554 | INFO | run_pipeline |   | 9       185  Bukhara  ...      False 2026-10-21 16:55:35.080694
+2026-10-21 16:55:35,554 | INFO | run_pipeline |   | 
+2026-10-21 16:55:35,554 | INFO | run_pipeline |   | [10 rows x 14 columns]
+2026-10-21 16:55:35,554 | INFO | run_pipeline | TUGADI (OK): Transform: raw -> clean_weather_data [2.4 s]
+2026-10-21 16:55:35,555 | INFO | run_pipeline | BOSHLANDI: KPI verification
+2026-10-21 16:55:35,864 | INFO | run_pipeline |   | Ustunlar: ['kpi_name', 'source', 'value']
+2026-10-21 16:55:35,864 | INFO | run_pipeline |   | KPI                         Computed    Expected  Natija
+2026-10-21 16:55:35,865 | INFO | run_pipeline |   | --------------------------------------------------------
+2026-10-21 16:55:35,865 | INFO | run_pipeline |   | total_days                     42.00       42.00  PASS
+2026-10-21 16:55:35,865 | INFO | run_pipeline |   | avg_temp                       13.12       13.12  PASS
+2026-10-21 16:55:35,865 | INFO | run_pipeline |   | max_temp                       24.40       24.40  PASS
+2026-10-21 16:55:35,866 | INFO | run_pipeline |   | hot_days                        0.00        0.00  PASS
+2026-10-21 16:55:35,866 | INFO | run_pipeline |   | rainy_days                      0.00        0.00  PASS
+2026-10-21 16:55:35,866 | INFO | run_pipeline |   | total_precipitation             0.00        0.00  PASS
+2026-10-21 16:55:35,867 | INFO | run_pipeline |   | temp_avg_errors                 0.00        0.00  PASS
+2026-10-21 16:55:35,867 | INFO | run_pipeline |   | temp_range_errors               0.00        0.00  PASS
+2026-10-21 16:55:35,867 | INFO | run_pipeline |   | hot_flag_errors                 0.00        0.00  PASS
+2026-10-21 16:55:35,868 | INFO | run_pipeline |   | rain_flag_errors                0.00        0.00  PASS
+2026-10-21 16:55:35,868 | INFO | run_pipeline |   | null_key_columns                0.00        0.00  PASS
+2026-10-21 16:55:35,868 | INFO | run_pipeline |   | duplicate_city_date             0.00        0.00  PASS
+2026-10-21 16:55:35,868 | INFO | run_pipeline |   | --------------------------------------------------------
+2026-10-21 16:55:35,869 | INFO | run_pipeline |   | UMUMIY NATIJA: PASS
+2026-10-21 16:55:35,869 | INFO | run_pipeline |   | CSV saqlandi: C:\Users\1\Desktop\python\weather_project\logs\kpi_results.csv
+2026-10-21 16:55:35,869 | INFO | run_pipeline | TUGADI (OK): KPI verification [0.3 s]
+2026-10-21 16:55:35,869 | INFO | run_pipeline | PIPELINE MUVAFFAQIYATLI TUGADI [15.7 s]
+2026-10-21 17:36:00,773 | INFO | run_pipeline | ============================================================
+2026-10-21 17:36:00,775 | INFO | run_pipeline | PIPELINE BOSHLANDI
+2026-10-21 17:36:00,777 | INFO | run_pipeline | BOSHLANDI: Extract: API -> raw_weather_data
+2026-10-21 17:36:12,942 | INFO | run_pipeline |   | Ulandi: ('ZUMRAD2555', 'weather_project')
+2026-10-21 17:36:12,942 | INFO | run_pipeline |   | OK: Tashkent (7 qator)
+2026-10-21 17:36:12,944 | INFO | run_pipeline |   | OK: Samarkand (7 qator)
+2026-10-21 17:36:12,944 | INFO | run_pipeline |   | OK: Bukhara (7 qator)
+2026-10-21 17:36:12,944 | INFO | run_pipeline |   | OK: Namangan (7 qator)
+2026-10-21 17:36:12,944 | INFO | run_pipeline |   | OK: Andijan (7 qator)
+2026-10-21 17:36:12,944 | INFO | run_pipeline |   | OK: Nukus (7 qator)
+2026-10-21 17:36:12,945 | INFO | run_pipeline |   | 42 ta qator yozildi (eskilari o'chirildi)
+2026-10-21 17:36:12,948 | INFO | run_pipeline | TUGADI (OK): Extract: API -> raw_weather_data [12.2 s]
+2026-10-21 17:36:12,949 | INFO | run_pipeline | BOSHLANDI: Transform: raw -> clean_weather_data
+2026-10-21 17:36:15,075 | INFO | run_pipeline |   | Raw dan o'qildi: 42 qator
+2026-10-21 17:36:15,076 | INFO | run_pipeline |   | 42 ta qator yozildi (eskilari o'chirildi)
+2026-10-21 17:36:15,076 | INFO | run_pipeline |   |    clean_id     city  ... is_hot_day                  loaded_at
+2026-10-21 17:36:15,076 | INFO | run_pipeline |   | 0       239  Andijan  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,077 | INFO | run_pipeline |   | 1       240  Andijan  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,077 | INFO | run_pipeline |   | 2       241  Andijan  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,077 | INFO | run_pipeline |   | 3       242  Andijan  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,077 | INFO | run_pipeline |   | 4       243  Andijan  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,078 | INFO | run_pipeline |   | 5       244  Andijan  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,078 | INFO | run_pipeline |   | 6       245  Andijan  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,078 | INFO | run_pipeline |   | 7       225  Bukhara  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,078 | INFO | run_pipeline |   | 8       226  Bukhara  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,078 | INFO | run_pipeline |   | 9       227  Bukhara  ...      False 2026-10-21 17:36:14.620734
+2026-10-21 17:36:15,079 | INFO | run_pipeline |   | 
+2026-10-21 17:36:15,079 | INFO | run_pipeline |   | [10 rows x 14 columns]
+2026-10-21 17:36:15,079 | INFO | run_pipeline | TUGADI (OK): Transform: raw -> clean_weather_data [2.1 s]
+2026-10-21 17:36:15,080 | INFO | run_pipeline | BOSHLANDI: KPI verification
+2026-10-21 17:36:15,343 | INFO | run_pipeline |   | Ustunlar: ['kpi_name', 'source', 'value']
+2026-10-21 17:36:15,343 | INFO | run_pipeline |   | KPI                         Computed    Expected  Natija
+2026-10-21 17:36:15,345 | INFO | run_pipeline |   | --------------------------------------------------------
+2026-10-21 17:36:15,347 | INFO | run_pipeline |   | total_days                     42.00       42.00  PASS
+2026-10-21 17:36:15,347 | INFO | run_pipeline |   | avg_temp                       13.12       13.12  PASS
+2026-10-21 17:36:15,348 | INFO | run_pipeline |   | max_temp                       24.40       24.40  PASS
+2026-10-21 17:36:15,349 | INFO | run_pipeline |   | hot_days                        0.00        0.00  PASS
+2026-10-21 17:36:15,350 | INFO | run_pipeline |   | rainy_days                      0.00        0.00  PASS
+2026-10-21 17:36:15,350 | INFO | run_pipeline |   | total_precipitation             0.00        0.00  PASS
+2026-10-21 17:36:15,351 | INFO | run_pipeline |   | temp_avg_errors                 0.00        0.00  PASS
+2026-10-21 17:36:15,352 | INFO | run_pipeline |   | temp_range_errors               0.00        0.00  PASS
+2026-10-21 17:36:15,353 | INFO | run_pipeline |   | hot_flag_errors                 0.00        0.00  PASS
+2026-10-21 17:36:15,353 | INFO | run_pipeline |   | rain_flag_errors                0.00        0.00  PASS
+2026-10-21 17:36:15,354 | INFO | run_pipeline |   | null_key_columns                0.00        0.00  PASS
+2026-10-21 17:36:15,355 | INFO | run_pipeline |   | duplicate_city_date             0.00        0.00  PASS
+2026-10-21 17:36:15,356 | INFO | run_pipeline |   | --------------------------------------------------------
+2026-10-21 17:36:15,357 | INFO | run_pipeline |   | UMUMIY NATIJA: PASS
+2026-10-21 17:36:15,360 | INFO | run_pipeline |   | CSV saqlandi: C:\Users\1\Desktop\python\weather_project\logs\kpi_results.csv
+2026-10-21 17:36:15,361 | INFO | run_pipeline | TUGADI (OK): KPI verification [0.3 s]
+2026-10-21 17:36:15,362 | INFO | run_pipeline | PIPELINE MUVAFFAQIYATLI TUGADI [14.6 s]
